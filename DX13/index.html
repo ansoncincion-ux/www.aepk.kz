@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1d3b91">
+    <meta
+      name="description"
+      content="Алматинский Экономическо-Правовой и Педагогический колледж — специальности, поступление, новости и студенческая жизнь. Официальный сайт AEPK.kz."
+    >
+    <meta name="keywords" content="АЭППК, AEPK, АЕПК, колледж Алматы, экономико-правовой колледж, педагогический колледж, поступление в колледж">
+    <meta name="author" content="Алматинский Экономическо-Правовой и Педагогический колледж">
+    <link rel="canonical" href="https://www.aepk.kz/">
+    <link rel="icon" type="image/png" href="https://www.aepk.kz/assets/college-seal.png">
+    <link rel="apple-touch-icon" href="https://www.aepk.kz/assets/college-seal.png">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:locale:alternate" content="kk_KZ">
+    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:site_name" content="АЭППК">
+    <meta property="og:title" content="Алматинский Экономическо-Правовой и Педагогический колледж">
+    <meta property="og:description" content="Специальности, поступление, новости и студенческая жизнь АЭППК.">
+    <meta property="og:url" content="https://www.aepk.kz/">
+    <meta property="og:image" content="https://www.aepk.kz/assets/college-campus.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Алматинский Экономическо-Правовой и Педагогический колледж">
+    <meta name="twitter:description" content="Официальный сайт колледжа: обучение, поступление и новости.">
+    <meta name="twitter:image" content="https://www.aepk.kz/assets/college-campus.png">
+    <title>АЭППК — Алматинский Экономическо-Правовой и Педагогический колледж</title>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CollegeOrUniversity",
+      "name": "Алматинский Экономическо-Правовой и Педагогический колледж",
+      "alternateName": "АЭППК",
+      "url": "https://www.aepk.kz/",
+      "logo": "https://www.aepk.kz/assets/college-seal.png",
+      "image": "https://www.aepk.kz/assets/college-campus.png",
+      "telephone": "+77782952393",
+      "email": "aeppk.2013@mail.ru",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Алматы",
+        "addressRegion": "Алматинская область",
+        "addressCountry": "KZ",
+        "streetAddress": "улица Райымбек батыра, 80А"
+      },
+      "sameAs": [
+        "https://www.instagram.com/college_almaty_aeppk20/",
+        "https://www.tiktok.com/@aeppk_01",
+        "https://www.youtube.com/channel/UCDsGG6eGMy3aY8uMLq2t2kw"
+      ]
+    }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="styles.css">
+    <script src="supabase-config.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Главная страница колледжа" data-i18n-aria="brandHomeLabel">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/college-seal.png" alt="">
+        </span>
+        <span class="brand-name">
+          <span class="brand-name__main">АЭППК</span>
+          <span class="brand-name__sub" data-i18n="brandSubtitle">АЛМАТЫ</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Открыть меню"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span></span><span></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Основная навигация" data-i18n-aria="navigationLabel">
+        <a class="nav-link nav-link--active" href="#home" data-i18n="navHome">Главная</a>
+        <a class="nav-link" href="#college" data-i18n="navCollege">О колледже</a>
+        <a class="nav-link" href="#specialties" data-i18n="navSpecialties">Специальности</a>
+        <a class="nav-link" href="#admissions" data-i18n="navApplicants">Абитуриенту</a>
+        <a class="nav-link" href="#students" data-i18n="navStudents">Студенту</a>
+        <a class="nav-link" href="#contacts" data-i18n="navContacts">Контакты</a>
+      </nav>
+
+      <div class="header-tools">
+        <a class="header-admin-link" id="header-admin-link" href="admin.html" aria-label="Открыть панель администратора" data-i18n-aria="openAdminPanelLabel" hidden>
+          <span class="header-admin-link__icon" aria-hidden="true">⚙</span>
+          <span data-i18n="openAdminPanel">Админ панель</span>
+        </a>
+        <a class="header-contact" href="tel:+77782952393" aria-label="Позвонить в колледж" data-i18n-aria="callCollegeLabel">
+          <span class="header-contact__icon" aria-hidden="true">↗</span>
+          <span data-i18n="callUs">Связаться</span>
+        </a>
+        <label class="language-switch">
+          <span class="sr-only" data-i18n="chooseLanguage">Выбрать язык</span>
+          <select aria-label="Язык сайта">
+            <option value="ru">🇷🇺 Русский</option>
+            <option value="kz">🇰🇿 Қазақша</option>
+            <option value="en">🇬🇧 English</option>
+            <option value="es">🇪🇸 Español</option>
+            <option value="fr">🇫🇷 Français</option>
+            <option value="it">🇮🇹 Italiano</option>
+            <option value="pt">🇵🇹 Português</option>
+            <option value="tr">🇹🇷 Türkçe</option>
+            <option value="mn">🇲🇳 Монгол</option>
+            <option value="ar">🇸🇦 العربية</option>
+            <option value="hi">🇮🇳 हिन्दी</option>
+            <option value="uz">🇺🇿 O‘zbekcha</option>
+            <option value="id">🇮🇩 Bahasa Indonesia</option>
+            <option value="th">🇹🇭 ไทย</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero__image" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="eyebrow eyebrow--light" data-i18n="heroEyebrow">АЭППК · Алматы</p>
+          <h1 id="hero-title" data-i18n="heroTitle" data-site-setting="hero_title">
+            Твоё образование.<br>
+            Твои возможности.
+          </h1>
+          <p class="hero__description" data-i18n="heroDescription" data-site-setting="hero_description">
+            Добро пожаловать в Алматинский Экономическо-Правовой и Педагогический колледж.
+            Здесь начинается путь к профессии и будущему, которое выбираешь ты.
+          </p>
+          <div class="hero__actions">
+            <a class="button button--primary" href="#admissions" data-i18n="heroPrimary">
+              Абитуриенту
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="button button--glass" href="#college" data-i18n="heroSecondary">О колледже</a>
+          </div>
+        </div>
+        <div class="hero__caption">
+          <span class="hero__caption-dot"></span>
+          <span data-i18n="heroCaption">Образование, которое открывает возможности</span>
+        </div>
+        <a class="hero__scroll" href="#college" aria-label="Прокрутить страницу вниз" data-i18n-aria="scrollDownLabel">
+          <span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="college-highlights section-wrap" aria-labelledby="highlights-title">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow" data-i18n="highlightsEyebrow">АЭППК · Алматы</p>
+            <h2 id="highlights-title" data-i18n="highlightsTitle">Найди своё направление</h2>
+          </div>
+          <span class="section-note" data-i18n="highlightsNote">Самое важное о поступлении и студенческой жизни</span>
+        </div>
+        <div class="college-highlights__grid">
+          <a class="college-highlight" href="#specialties"><span>01</span><strong data-i18n="highlightPrograms">Направления обучения</strong><span aria-hidden="true">↗</span></a>
+          <a class="college-highlight" href="#application"><span>02</span><strong data-i18n="highlightAdmissions">Поступающим и документы</strong><span aria-hidden="true">↗</span></a>
+          <a class="college-highlight" href="#contests"><span>03</span><strong data-i18n="highlightOpportunities">Конкурсы и достижения</strong><span aria-hidden="true">↗</span></a>
+          <a class="college-highlight" href="#team"><span>04</span><strong data-i18n="highlightTeam">Преподаватели и команда</strong><span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="intro section-wrap" id="college">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="collegeEyebrow">Наш колледж</p>
+          <h2 data-i18n="collegeTitle" data-site-setting="college_title">Знания для уверенного старта</h2>
+        </div>
+        <div class="intro__copy">
+          <p data-i18n="collegeDescription" data-site-setting="college_description">
+            Алматинский Экономическо-Правовой и Педагогический колледж объединяет
+            практическое обучение, поддержку преподавателей и насыщенную студенческую жизнь.
+          </p>
+          <a class="text-link" href="#contacts">
+            <span data-i18n="learnMore">Узнать больше</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="film-section section-wrap">
+        <div class="film-card">
+          <div class="film-card__poster">
+            <span class="film-card__badge" data-i18n="filmBadge">АЭППК · Алматы</span>
+            <span class="film-card__wordmark">ТВОЁ<br>БУДУЩЕЕ</span>
+            <a
+              class="film-card__play"
+              href="https://www.youtube.com/results?search_query=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%BE-%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B8%20%D0%9F%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6"
+              target="_blank"
+              rel="noreferrer"
+              aria-label="Открыть поиск видеороликов о колледже на YouTube"
+              data-i18n-aria="filmSearchLabel"
+            ><span aria-hidden="true">▶</span></a>
+            <span class="film-card__duration" data-i18n="filmLinkLabel">Видео о колледже</span>
+          </div>
+          <div class="film-card__copy">
+            <p class="eyebrow" data-i18n="filmEyebrow">Почувствуй атмосферу</p>
+            <h2 data-i18n="filmTitle">Колледж — это больше, чем учёба</h2>
+            <p data-i18n="filmText">Знакомься с жизнью АЭППК, событиями и возможностями для студентов. Открой видеопрезентацию колледжа.</p>
+            <a class="text-link" href="https://www.youtube.com/results?search_query=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B8%D0%B9%20%D0%AD%D0%BA%D0%BE%D0%BD%D0%BE%D0%BC%D0%B8%D0%BA%D0%BE-%D0%9F%D1%80%D0%B0%D0%B2%D0%BE%D0%B2%D0%BE%D0%B9%20%D0%B8%20%D0%9F%D0%B5%D0%B4%D0%B0%D0%B3%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BA%D0%BE%D0%BB%D0%BB%D0%B5%D0%B4%D0%B6" target="_blank" rel="noreferrer"><span data-i18n="filmWatch">Найти видео на YouTube</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="campaign-section section-wrap" id="admissions">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow" data-i18n="campaignEyebrow">Поступление в АЭППК</p>
+            <h2 data-i18n="campaignTitle">Твоя история начинается здесь</h2>
+          </div>
+          <div class="slider-controls">
+            <button class="slider-arrow" type="button" data-slide="previous" aria-label="Предыдущие объявления" data-i18n-aria="previousCampaignsLabel">←</button>
+            <button class="slider-arrow" type="button" data-slide="next" aria-label="Следующие объявления" data-i18n-aria="nextCampaignsLabel">→</button>
+          </div>
+        </div>
+        <div class="campaign-track" id="college-news-track" aria-label="Информация для абитуриентов" data-i18n-aria="campaignTrackLabel">
+          <article class="campaign-card campaign-card--open">
+            <div class="campaign-card__image">
+              <span class="campaign-card__tag" data-i18n="campaignTag">Приёмная комиссия</span>
+              <span class="campaign-card__visual">АЭППК</span>
+            </div>
+            <div class="campaign-card__body">
+              <span class="campaign-card__eyebrow" data-i18n="campaignOneKicker">Поступай в колледж</span>
+              <h3 data-i18n="campaignOneTitle">Приёмная комиссия открыта</h3>
+              <p data-i18n="campaignOneText">Узнайте о направлениях подготовки и документах для поступления.</p>
+              <a class="text-link" href="#application"><span data-i18n="applyNow">Оставить заявку</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="campaign-card campaign-card--study">
+            <div class="campaign-card__image">
+              <span class="campaign-card__tag" data-i18n="campaignTagPrograms">11 направлений</span>
+              <span class="campaign-card__visual campaign-card__visual--outline">ТВОЙ<br>ВЫБОР</span>
+            </div>
+            <div class="campaign-card__body">
+              <span class="campaign-card__eyebrow" data-i18n="campaignTwoKicker">Выбери своё</span>
+              <h3 data-i18n="campaignTwoTitle">Профессия по интересам</h3>
+              <p data-i18n="campaignTwoText">Экономика, право, IT, туризм и педагогика — найди свой путь.</p>
+              <a class="text-link" href="#specialties"><span data-i18n="allPrograms">Все специальности</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="campaign-card campaign-card--community">
+            <div class="campaign-card__image">
+              <span class="campaign-card__tag" data-i18n="campaignTagLife">Студенческая жизнь</span>
+              <span class="campaign-card__visual campaign-card__visual--community">БОЛЬШЕ<br>ВОЗМОЖНОСТЕЙ</span>
+            </div>
+            <div class="campaign-card__body">
+              <span class="campaign-card__eyebrow" data-i18n="campaignThreeKicker">Учись и развивайся</span>
+              <h3 data-i18n="campaignThreeTitle">Учёба — это больше</h3>
+              <p data-i18n="campaignThreeText">Проекты, события, волонтёрство и новые друзья ждут тебя.</p>
+              <a class="text-link" href="https://college-aeppk.kz" target="_blank" rel="noreferrer"><span data-i18n="allNews">Все новости на сайте колледжа</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="campaign-card campaign-card--future">
+            <div class="campaign-card__image">
+              <span class="campaign-card__tag" data-i18n="campaignTagFuture">Будущая профессия</span>
+              <span class="campaign-card__visual campaign-card__visual--outline">ШАГ<br>ВПЕРЁД</span>
+            </div>
+            <div class="campaign-card__body">
+              <span class="campaign-card__eyebrow" data-i18n="campaignFourKicker">Твой следующий шаг</span>
+              <h3 data-i18n="campaignFourTitle">Навыки для реальной жизни</h3>
+              <p data-i18n="campaignFourText">Получай знания, пробуй себя в проектах и готовься к выбранной профессии.</p>
+              <a class="text-link" href="#application"><span data-i18n="applyNow">Оставить заявку</span><span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="contests-section section-wrap" id="contests">
+        <div class="section-title-row">
+          <div>
+            <p class="eyebrow" data-i18n="contestsEyebrow">Возможности для студентов</p>
+            <h2 data-i18n="contestsTitle">Конкурсы и достижения</h2>
+          </div>
+          <a class="text-link" href="https://college-aeppk.kz" target="_blank" rel="noreferrer"><span data-i18n="contestAnnouncements">Следить за объявлениями</span><span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contests-grid">
+          <article class="contest-card contest-card--business">
+            <span class="contest-card__number">01</span>
+            <span class="contest-card__icon" aria-hidden="true">↗</span>
+            <p class="eyebrow" data-i18n="contestOneKicker">Идеи и предпринимательство</p>
+            <h3 data-i18n="contestOneTitle">Конкурсы бизнес-идей</h3>
+            <p data-i18n="contestOneText">Представь свою идею, научись работать в команде и попробуй решить настоящую задачу.</p>
+            <a href="https://college-aeppk.kz" target="_blank" rel="noreferrer" data-i18n="contestLearnMore">Условия и объявления ↗</a>
+          </article>
+          <article class="contest-card contest-card--creative">
+            <span class="contest-card__number">02</span>
+            <span class="contest-card__icon" aria-hidden="true">✦</span>
+            <p class="eyebrow" data-i18n="contestTwoKicker">Таланты и творчество</p>
+            <h3 data-i18n="contestTwoTitle">Творческие конкурсы</h3>
+            <p data-i18n="contestTwoText">Покажи свои способности, участвуй в культурных и студенческих событиях колледжа.</p>
+            <a href="https://college-aeppk.kz" target="_blank" rel="noreferrer" data-i18n="contestLearnMore">Условия и объявления ↗</a>
+          </article>
+          <article class="contest-card contest-card--olympiad">
+            <span class="contest-card__number">03</span>
+            <span class="contest-card__icon" aria-hidden="true">★</span>
+            <p class="eyebrow" data-i18n="contestThreeKicker">Знания и мастерство</p>
+            <h3 data-i18n="contestThreeTitle">Олимпиады и проекты</h3>
+            <p data-i18n="contestThreeText">Развивай профессиональные навыки и участвуй в предметных олимпиадах и проектах.</p>
+            <a href="https://college-aeppk.kz" target="_blank" rel="noreferrer" data-i18n="contestLearnMore">Условия и объявления ↗</a>
+          </article>
+        </div>
+        <p class="contests-note" data-i18n="contestNote">Даты и правила конкретных конкурсов публикуются колледжем отдельно — уточняйте актуальные объявления.</p>
+      </section>
+
+      <section class="specialties-section" id="specialties">
+        <div class="section-wrap specialties-section__inner">
+          <div class="section-title-row">
+            <div>
+              <p class="eyebrow" data-i18n="specialtiesEyebrow">Построй своё будущее</p>
+              <h2 data-i18n="specialtiesTitle">Специальности</h2>
+            </div>
+            <p class="section-note" data-i18n="specialtiesNote">Выбери направление, которое подходит именно тебе</p>
+          </div>
+          <div class="specialties-grid" id="specialties-grid">
+            <article class="specialty-card"><span>01</span><h3 data-i18n="specialtyBank">Банковское и страховое дело</h3><p data-i18n="specialtyBankText">Финансы, банковские услуги и страхование.</p></article>
+            <article class="specialty-card"><span>02</span><h3 data-i18n="specialtyManagement">Менеджмент</h3><p data-i18n="specialtyManagementText">Организация и управление рабочими процессами.</p></article>
+            <article class="specialty-card"><span>03</span><h3 data-i18n="specialtyPedagogy">Педагогика и методика начального обучения</h3><p data-i18n="specialtyPedagogyText">Подготовка специалистов для начального образования.</p></article>
+            <article class="specialty-card"><span>04</span><h3 data-i18n="specialtyTranslation">Переводческое дело</h3><p data-i18n="specialtyTranslationText">Практика письменного и устного перевода.</p></article>
+            <article class="specialty-card"><span>05</span><h3 data-i18n="specialtyLaw">Правоведение</h3><p data-i18n="specialtyLawText">Основы права, правовых норм и делопроизводства.</p></article>
+            <article class="specialty-card"><span>06</span><h3 data-i18n="specialtySoftware">Программное обеспечение</h3><p data-i18n="specialtySoftwareText">Информационные технологии и программные решения.</p></article>
+            <article class="specialty-card"><span>07</span><h3 data-i18n="specialtySocial">Социальная работа</h3><p data-i18n="specialtySocialText">Поддержка людей и социальные проекты.</p></article>
+            <article class="specialty-card"><span>08</span><h3 data-i18n="specialtyTourism">Туризм</h3><p data-i18n="specialtyTourismText">Организация путешествий и туристических услуг.</p></article>
+            <article class="specialty-card"><span>09</span><h3 data-i18n="specialtyAccounting">Учёт и аудит</h3><p data-i18n="specialtyAccountingText">Бухгалтерский учёт и основы аудита.</p></article>
+            <article class="specialty-card"><span>10</span><h3 data-i18n="specialtyTransport">Организация перевозок</h3><p data-i18n="specialtyTransportText">Планирование и организация транспортных процессов.</p></article>
+            <article class="specialty-card"><span>11</span><h3 data-i18n="specialtyAuto">Техническое обслуживание и ремонт автотранспорта</h3><p data-i18n="specialtyAutoText">Обслуживание, диагностика и ремонт автомобилей.</p></article>
+          </div>
+          <a class="button button--primary specialties-cta" href="#application"><span data-i18n="askAdmissions">Спросить о поступлении</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="benefits-section section-wrap">
+        <div class="section-heading section-heading--center">
+          <p class="eyebrow" data-i18n="benefitsEyebrow">Обучение с перспективой</p>
+          <h2 data-i18n="benefitsTitle">Почему выбирают АЭППК?</h2>
+        </div>
+        <div class="benefits-grid">
+          <article class="benefit-card"><span class="benefit-card__icon">✦</span><h3 data-i18n="benefitQuality">Качественное образование</h3><p data-i18n="benefitQualityText">Актуальные программы и поддержка преподавателей в процессе обучения.</p></article>
+          <article class="benefit-card"><span class="benefit-card__icon">↗</span><h3 data-i18n="benefitCareer">Путь к профессии</h3><p data-i18n="benefitCareerText">Практические знания помогают подготовиться к выбранной специальности.</p></article>
+          <article class="benefit-card"><span class="benefit-card__icon">▤</span><h3 data-i18n="benefitResources">Учебные ресурсы</h3><p data-i18n="benefitResourcesText">Библиотека и материалы для самостоятельной работы и развития.</p></article>
+          <article class="benefit-card"><span class="benefit-card__icon">⌂</span><h3 data-i18n="benefitCommunity">Студенческая жизнь</h3><p data-i18n="benefitCommunityText">Мероприятия, творчество, спорт и новые знакомства.</p></article>
+        </div>
+      </section>
+
+      <section class="director-section section-wrap" id="director">
+        <div class="director-card">
+          <div class="director-card__portrait">
+            <img src="https://i.ibb.co.com/Zp7QyyW2/IMG-0175.jpg" alt="Хушкелдиева Сандугаш Бакбергеновна, директор колледжа" data-i18n-alt="directorPhotoAlt" loading="lazy">
+            <span class="director-card__portrait-label" data-i18n="directorLabel">Директор колледжа</span>
+          </div>
+          <div class="director-card__content">
+            <p class="eyebrow" data-i18n="directorEyebrow">Слово директора</p>
+            <h2 data-i18n="directorTitle" data-site-setting="director_title">Добро пожаловать в АЭППК</h2>
+            <h3 data-site-setting="director_name">Хушкелдиева Сандугаш Бакбергеновна</h3>
+            <p class="director-card__role" data-i18n="directorRole" data-site-setting="director_role">Директор Алматинского Экономическо-Правового и Педагогического колледжа</p>
+            <p data-i18n="directorText" data-site-setting="director_text">Поступление в колледж — важный шаг к будущей профессии. Мы стремимся дать студентам не только знания, но и уверенность, самостоятельность и возможность раскрыть свои способности. Теория, практика и активная студенческая жизнь помогают каждому найти свой путь.</p>
+            <a class="text-link" href="#college"><span data-i18n="aboutCollege">О колледже</span><span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="team-section" id="team">
+        <div class="section-wrap team-section__inner">
+          <div class="team-section__heading">
+            <div>
+              <p class="eyebrow eyebrow--light" data-i18n="teamEyebrow">Люди, которые помогают расти</p>
+              <h2 data-i18n="teamTitle">Наш коллектив</h2>
+            </div>
+            <a class="button button--glass" href="#contacts" data-i18n="contactTeam">Связаться с колледжем</a>
+          </div>
+          <div class="team-grid">
+            <article class="team-card">
+              <span class="team-card__initials">СБ</span>
+              <div><h3 data-site-setting="director_name">Хушкелдиева Сандугаш Бакбергеновна</h3><p data-i18n="directorRoleShort">Директор колледжа</p></div>
+            </article>
+            <article class="team-card">
+              <span class="team-card__initials">СЗ</span>
+              <div><h3>Сағындықова Зейнура Асқарқызы</h3><p data-i18n="deputyRole">Заместитель директора по учебно-воспитательной работе</p></div>
+            </article>
+            <article class="team-card team-card--more">
+              <span class="team-card__initials">+</span>
+              <div><h3 data-i18n="teamMembers">Преподаватели и сотрудники</h3><p data-i18n="teamMore">Узнайте больше о преподавательском составе и работе колледжа.</p></div>
+              <a href="https://college-aeppk.kz" target="_blank" rel="noreferrer" data-i18n="oldSiteTeam">Страница коллектива ↗</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="application-section" id="application">
+        <div class="section-wrap application-section__inner">
+          <div class="application-copy">
+            <p class="eyebrow eyebrow--light" data-i18n="applicationEyebrow">Приёмная комиссия</p>
+            <h2 data-i18n="applicationTitle">Сделай первый шаг к своей профессии</h2>
+            <p data-i18n="applicationText">Оставь контакты — откроется письмо в твоей почте, чтобы задать вопрос приёмной комиссии.</p>
+            <a class="application-phone" href="tel:+77478829107">+7 (747) 882-91-07</a>
+          </div>
+          <form class="application-form" id="application-form">
+            <label><span data-i18n="formName">Имя</span><input name="name" autocomplete="name" required></label>
+            <label><span data-i18n="formPhone">Номер телефона</span><input name="phone" type="tel" autocomplete="tel" placeholder="+7 (___) ___-__-__" required></label>
+            <label><span data-i18n="formSpecialty">Интересующая специальность</span>
+              <select name="specialty" required>
+                <option value="" data-i18n="formChoose">Выберите направление</option>
+                <option data-i18n="specialtyBank">Банковское и страховое дело</option>
+                <option data-i18n="specialtyManagement">Менеджмент</option>
+                <option data-i18n="specialtyPedagogy">Педагогика и методика начального обучения</option>
+                <option data-i18n="specialtyTranslation">Переводческое дело</option>
+                <option data-i18n="specialtyLaw">Правоведение</option>
+                <option data-i18n="specialtySoftware">Программное обеспечение</option>
+                <option data-i18n="specialtySocial">Социальная работа</option>
+                <option data-i18n="specialtyTourism">Туризм</option>
+                <option data-i18n="specialtyAccounting">Учёт и аудит</option>
+                <option data-i18n="specialtyTransport">Организация перевозок</option>
+                <option data-i18n="specialtyAuto">Техническое обслуживание и ремонт автотранспорта</option>
+                <option data-i18n="specialtyOther">Другое</option>
+              </select>
+            </label>
+            <button class="button button--primary" type="submit"><span data-i18n="formSubmit">Написать в приёмную</span><span aria-hidden="true">↗</span></button>
+            <p class="application-form__note" data-i18n="formNote">Нажимая кнопку, вы создаёте письмо в почтовом приложении. Данные не отправляются на сервер сайта.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="audience-grid section-wrap" aria-label="Разделы сайта" data-i18n-aria="audienceSectionsLabel">
+        <a class="audience-card audience-card--admissions" href="#application">
+          <span class="audience-card__number">01</span>
+          <span class="audience-card__icon" aria-hidden="true">↗</span>
+          <span class="audience-card__content">
+            <span class="audience-card__label" data-i18n="admissionsLabel">Начни свой путь</span>
+            <strong data-i18n="admissionsTitle">Абитуриенту</strong>
+            <span data-i18n="admissionsText">Всё о поступлении, документах и выборе специальности</span>
+          </span>
+        </a>
+        <a class="audience-card audience-card--students" href="#students">
+          <span class="audience-card__number">02</span>
+          <span class="audience-card__icon" aria-hidden="true">↗</span>
+          <span class="audience-card__content">
+            <span class="audience-card__label" data-i18n="studentsLabel">Учись и развивайся</span>
+            <strong data-i18n="studentsTitle">Студенту</strong>
+            <span data-i18n="studentsText">Полезные ресурсы для учёбы и студенческой жизни</span>
+          </span>
+        </a>
+        <a class="audience-card audience-card--learning" href="#distance-learning">
+          <span class="audience-card__number">03</span>
+          <span class="audience-card__icon" aria-hidden="true">↗</span>
+          <span class="audience-card__content">
+            <span class="audience-card__label" data-i18n="learningLabel">Учись откуда удобно</span>
+            <strong data-i18n="learningTitle">Онлайн-обучение</strong>
+            <span data-i18n="learningText">Доступ к учебным материалам и дистанционным занятиям</span>
+          </span>
+        </a>
+      </section>
+
+      <section class="student-services section-wrap" id="students">
+        <div class="section-title-row">
+          <div><p class="eyebrow" data-i18n="studentEyebrow">Студентам</p><h2 data-i18n="studentTitle">Всё для учёбы и развития</h2></div>
+          <span class="section-note" data-i18n="studentNote">Полезные разделы для студентов и преподавателей</span>
+        </div>
+        <div class="student-services__grid">
+          <a class="student-service" href="https://college-aeppk.kz" target="_blank" rel="noreferrer" id="library">
+            <span class="student-service__icon" aria-hidden="true">▤</span>
+            <span><strong data-i18n="libraryTitle">Библиотека</strong><small data-i18n="libraryText">Учебные материалы и ресурсы колледжа</small></span>
+            <span class="student-service__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="student-service" href="#admission-steps" id="distance-learning">
+            <span class="student-service__icon" aria-hidden="true">⌁</span>
+            <span><strong data-i18n="distanceTitle">Дистанционное обучение</strong><small data-i18n="distanceText">Онлайн-формат и учебные ресурсы</small></span>
+            <span class="student-service__arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="student-service" href="https://college-aeppk.kz" target="_blank" rel="noreferrer" id="facilities">
+            <span class="student-service__icon" aria-hidden="true">⌂</span>
+            <span><strong data-i18n="facilitiesTitle">Материально-техническая база</strong><small data-i18n="facilitiesText">Учебные пространства и инфраструктура</small></span>
+            <span class="student-service__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="path-section" id="admission-steps">
+        <div class="path-section__inner section-wrap">
+          <div class="section-heading section-heading--light">
+            <p class="eyebrow eyebrow--light" data-i18n="pathEyebrow">Поступление</p>
+            <h2 data-i18n="pathTitle">Твой следующий шаг начинается здесь</h2>
+          </div>
+          <div class="path-steps">
+            <article class="path-step">
+              <span class="path-step__number">01</span>
+              <h3 data-i18n="stepOneTitle">Выбери направление</h3>
+              <p data-i18n="stepOneText">Определи, какая область знаний тебе интересна.</p>
+            </article>
+            <article class="path-step">
+              <span class="path-step__number">02</span>
+              <h3 data-i18n="stepTwoTitle">Уточни документы</h3>
+              <p data-i18n="stepTwoText">Свяжись с приёмной комиссией, чтобы узнать актуальный список.</p>
+            </article>
+            <article class="path-step">
+              <span class="path-step__number">03</span>
+              <h3 data-i18n="stepThreeTitle">Подай заявление</h3>
+              <p data-i18n="stepThreeText">Сделай первый шаг к обучению и новой профессии.</p>
+            </article>
+          </div>
+          <a class="button button--white" href="tel:+77782952393">
+            <span data-i18n="admissionQuestion">Есть вопросы? Позвоните нам</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="faq-section" id="project-faq" aria-labelledby="faq-title">
+        <div class="section-wrap faq-section__inner">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="faqEyebrow">Қорғауға дайындық</p>
+            <h2 id="faq-title" data-i18n="faqTitle">Жоба туралы сұрақтар</h2>
+            <p class="faq-section__intro" data-i18n="faqIntro">Сайттың бейімделуі, әкімші панелі, деректер қоры және жариялануы туралы қысқаша жауаптар.</p>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item">
+              <summary data-i18n="faqResponsiveQuestion">Сайт телефон мен планшетке қалай бейімделеді?</summary>
+              <p data-i18n="faqResponsiveAnswer">Икемді CSS торлары мен экран өлшеміне сай стильдер мәзірді, жаңалықтарды және картаны тар экранда бір бағанға жинайды.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faqAdminQuestion">Жаңалық пен фотосуретті қалай қосады?</summary>
+              <p data-i18n="faqAdminAnswer">Қызметкер админ панельге жеке аккаунтпен кіріп, жаңалықты үш тілде толтырады, фотосуретті жүктейді және жариялайды.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faqDatabaseQuestion">Supabase не үшін қолданылады?</summary>
+              <p data-i18n="faqDatabaseAnswer">Supabase жаңалықтар базасы мен фотосуреттерді ортақ онлайн сақтауға арналған. Жарияланған жаңалықты барлық келуші көреді.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faqSecurityQuestion">Админ панель мен деректер қалай қорғалады?</summary>
+              <p data-i18n="faqSecurityAnswer">Кіру шақырылған әкімшілерге ғана беріледі. Supabase Row Level Security жарияланбаған жаңалықтарды жасырып, өзгертуге тек кірген әкімшіге рұқсат етеді.</p>
+            </details>
+            <details class="faq-item">
+              <summary data-i18n="faqHostingQuestion">Сайтты хостинг пен доменге қалай шығарады?</summary>
+              <p data-i18n="faqHostingAnswer">Файлдар HTTPS қолдайтын хостингке жүктеледі, доменнің DNS жазбалары сол хостингке бағытталады. Supabase Auth-та сайт домені рұқсат етілген мекенжай ретінде бапталады.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contacts">
+        <div class="contact-section__details">
+          <div class="section-wrap contact-section__inner">
+            <div class="contact-section__intro">
+              <p class="eyebrow eyebrow--light" data-i18n="contactEyebrow">Мы на связи</p>
+              <h2 data-i18n="contactTitle">Давайте знакомиться</h2>
+              <p data-i18n="contactText">Позвоните или напишите нам — поможем сориентироваться и ответим на вопросы.</p>
+            </div>
+            <div class="contact-card">
+              <div class="contact-card__top"><span class="contact-card__icon" aria-hidden="true">✳</span><span data-i18n="contactCardLabel">Приёмная и справочная</span></div>
+              <a href="tel:+77782952393">+7 778 295-23-93</a>
+              <a href="tel:+77021978482">+7 702 197-84-82</a>
+              <a href="tel:+77478829107">+7 747 882-91-07</a>
+              <a class="contact-card__email" href="mailto:aeppk.2013@mail.ru">aeppk.2013@mail.ru</a>
+              <p class="contact-card__address" data-i18n="contactAddress">Алматинская область, Талгарский район, село Бесагаш, улица Райымбек Батыра, 80А</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-map">
+          <iframe
+            title="Карта проезда к Алматинскому Экономическо-Правовому и Педагогическому колледжу"
+            data-i18n-title="mapFrameTitle"
+            src="https://maps.google.com/maps?q=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%91%D0%B5%D1%81%D0%B0%D0%B3%D0%B0%D1%88%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A0%D0%B0%D0%B9%D1%8B%D0%BC%D0%B1%D0%B5%D0%BA%20%D0%91%D0%B0%D1%82%D1%8B%D1%80%D0%B0%2C%2080%D0%90&amp;output=embed&amp;hl=ru"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+          <a class="contact-map__link" href="https://maps.google.com/?q=%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C%2C%20%D1%81%D0%B5%D0%BB%D0%BE%20%D0%91%D0%B5%D1%81%D0%B0%D0%B3%D0%B0%D1%88%2C%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%20%D0%A0%D0%B0%D0%B9%D1%8B%D0%BC%D0%B1%D0%B5%D0%BA%20%D0%91%D0%B0%D1%82%D1%8B%D1%80%D0%B0%2C%2080%D0%90" target="_blank" rel="noreferrer" data-i18n="openMap">Открыть карту ↗</a>
+        </div>
+      </section>
+    </main>
+
+    <aside class="quick-contact" aria-label="Связаться и подписаться" data-i18n-aria="quickContactLabel">
+      <div class="quick-contact__links" id="quick-contact-links" aria-hidden="true" inert>
+        <a class="quick-contact__link quick-contact__link--google" href="https://www.google.com/search?q=%D0%90%D0%AD%D0%9F%D0%9F%D0%9A+%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B" target="_blank" rel="noreferrer" aria-label="Найти колледж в Google" data-i18n-aria="socialGoogleLabel"><span aria-hidden="true">G</span><span class="quick-contact__label" data-i18n="socialGoogle">Google</span></a>
+        <a class="quick-contact__link quick-contact__link--instagram" href="https://www.instagram.com/college_almaty_aeppk20/" target="_blank" rel="noreferrer" aria-label="Instagram колледжа" data-i18n-aria="socialInstagramLabel"><span aria-hidden="true">◎</span><span class="quick-contact__label">Instagram</span></a>
+        <a class="quick-contact__link quick-contact__link--tiktok" href="https://www.tiktok.com/@aeppk_01" target="_blank" rel="noreferrer" aria-label="TikTok колледжа" data-i18n-aria="socialTikTokLabel"><span aria-hidden="true">♪</span><span class="quick-contact__label">TikTok</span></a>
+        <a class="quick-contact__link quick-contact__link--youtube" href="https://www.youtube.com/channel/UCDsGG6eGMy3aY8uMLq2t2kw" target="_blank" rel="noreferrer" aria-label="YouTube колледжа" data-i18n-aria="socialYouTubeLabel"><span aria-hidden="true">▶</span><span class="quick-contact__label">YouTube</span></a>
+        <a class="quick-contact__link quick-contact__link--facebook" href="https://www.facebook.com/search/top?q=%D0%90%D0%AD%D0%9F%D0%9F%D0%9A%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B" target="_blank" rel="noreferrer" aria-label="Найти колледж в Facebook" data-i18n-aria="socialFacebookLabel"><span aria-hidden="true">f</span><span class="quick-contact__label">Facebook</span></a>
+        <a class="quick-contact__link quick-contact__link--vk" href="https://vk.com/search?c%5Bq%5D=%D0%90%D0%AD%D0%9F%D0%9F%D0%9A%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B&c%5Bsection%5D=communities" target="_blank" rel="noreferrer" aria-label="Найти колледж во ВКонтакте" data-i18n-aria="socialVkLabel"><span aria-hidden="true">ᴠκ</span><span class="quick-contact__label">ВКонтакте</span></a>
+        <a class="quick-contact__link quick-contact__link--whatsapp" href="https://wa.me/77782952393" target="_blank" rel="noreferrer" aria-label="WhatsApp колледжа" data-i18n-aria="socialWhatsAppLabel"><span aria-hidden="true">◉</span><span class="quick-contact__label">WhatsApp</span></a>
+        <a class="quick-contact__link quick-contact__link--telegram" href="https://t.me/share/url?url=https%3A%2F%2Fcollege-aeppk.kz&text=%D0%90%D0%AD%D0%9F%D0%9F%D0%9A" target="_blank" rel="noreferrer" aria-label="Поделиться сайтом в Telegram" data-i18n-aria="socialTelegramLabel"><span aria-hidden="true">➤</span><span class="quick-contact__label">Telegram</span></a>
+        <a class="quick-contact__link quick-contact__link--mail" href="mailto:aeppk.2013@mail.ru" aria-label="Написать по электронной почте" data-i18n-aria="socialEmailLabel"><span aria-hidden="true">✉</span><span class="quick-contact__label" data-i18n="socialEmail">Электронная почта</span></a>
+      </div>
+      <button class="quick-contact__toggle" type="button" aria-expanded="false" aria-controls="quick-contact-links" aria-label="Открыть социальные сети">
+        <span class="quick-contact__toggle-icon" aria-hidden="true">☰</span>
+        <span class="quick-contact__toggle-text" data-i18n="socialToggle">Соцсети и связь</span>
+      </button>
+    </aside>
+
+    <footer class="site-footer">
+      <a class="brand brand--footer" href="#home">
+        <span class="brand-mark" aria-hidden="true">
+          <img src="assets/college-seal.png" alt="">
+        </span>
+        <span class="brand-name">
+          <span class="brand-name__main">АЭППК</span>
+          <span class="brand-name__sub" data-i18n="brandSubtitle">АЛМАТЫ</span>
+        </span>
+      </a>
+      <p data-i18n="footerName">Алматинский Экономическо-Правовой и Педагогический колледж</p>
+      <a href="mailto:aeppk.2013@mail.ru">aeppk.2013@mail.ru</a>
+      <span class="site-footer__copyright">© <span id="current-year"></span> АЭППК</span>
+    </footer>
+  </body>
+</html>

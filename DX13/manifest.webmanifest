@@ -1,0 +1,19 @@
+{
+  "name": "АЭППК — Алматинский Экономическо-Правовой и Педагогический колледж",
+  "short_name": "АЭППК",
+  "description": "Официальный сайт Алматинского Экономическо-Правового и Педагогического колледжа",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#183578",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "/assets/college-seal.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
